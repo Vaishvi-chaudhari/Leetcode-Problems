@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0853-car-fleet](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0912-sort-an-array) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0767-reorganize-string](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0791-custom-sort-string) |
+| [0853-car-fleet](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0853-car-fleet) |
 | [0905-sort-array-by-parity](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -586,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0844-backspace-string-compare) |
+| [0853-car-fleet](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0853-car-fleet) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## String Matching
@@ -601,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0853-car-fleet) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
