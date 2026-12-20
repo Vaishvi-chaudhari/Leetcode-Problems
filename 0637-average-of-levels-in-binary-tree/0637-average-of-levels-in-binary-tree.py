@@ -4,6 +4,8 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
+from collections import deque
+
 class Solution:
     def averageOfLevels(self, root: TreeNode | None) -> list[float]:
         if not root:
