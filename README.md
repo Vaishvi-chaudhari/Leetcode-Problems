@@ -694,6 +694,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0052-n-queens-ii) |
 | [0093-restore-ip-addresses](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0113-path-sum-ii) |
@@ -928,6 +929,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/Vaishvi-chaudhari/Leetcode-Problems/tree/master/0052-n-queens-ii) |
 ## Dancing Links
 |  |
 | ------- |
