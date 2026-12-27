@@ -12,7 +12,6 @@ class Solution:
             for c in range(n):
                 if c in cols or (r - c) in diag or (r + c) in anti_diag:
                     continue
-                
                 cols.add(c); diag.add(r - c); anti_diag.add(r + c)
                 count += backtrack(r + 1)
                 cols.remove(c); diag.remove(r - c); anti_diag.remove(r + c)
